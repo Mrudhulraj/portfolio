@@ -1,45 +1,33 @@
-# My Portfolio
+# Mrudhulraj Natarajan — Portfolio
 
-## Tech Stack
+Personal portfolio website built on the [heemmanshuu/portfolio](https://github.com/heemmanshuu/portfolio) Next.js 16 + Tailwind CSS v4 template, tailored for **Systems Engineering** and **AI Infrastructure**.
 
-- React 19
-- Vite 5
-- React Router DOM
-- React Icons
-- CSS (custom properties, grid, flexbox)
+## Features
 
-## 📁 Project Structure
+- Exact dark-mode template aesthetic with Biotif, Neuzeit Grotesk Bold, and Fira Code fonts
+- Global `Cmd+K` / `Ctrl+K` command bar with Lottie icons & keyboard shortcuts
+- **About**: Headshot portrait, Systems/AI bio, copy-to-clipboard bio, technical skills, career & education timeline
+- **Experience**: Apache Texera, Cohesity, Ericsson, plus direct links to both AI/ML and Systems Engineer resume PDFs
+- **Projects**: Interactive filter (`All`, `Ongoing`, `Systems Engineer`, `AI Engineer`) featuring ongoing work on **CPUInfer** and **AI Coding Agent** alongside 9 resume projects
+- **Publications**: ICT4SD 2022, I2CT 2024, and IWPC Workshop 2025
+- **Contact**: Email form with graceful `mailto:mrudhuln@uci.edu` fallback when Resend is not configured
 
-```
-src/
-├── components/
-│   ├── Navbar/         # Fixed navigation bar
-│   ├── Hero/           # Landing hero section
-│   ├── About/          # About me section
-│   ├── Projects/       # Projects showcase with filter
-│   ├── Skills/         # Skills & technologies
-│   ├── Contact/        # Contact form
-│   └── Footer/         # Footer with links
-├── data/
-│   └── portfolioData.js  # ⭐ All your content lives here
-├── App.jsx
-├── App.css
-├── main.jsx
-└── index.css
-```
-
-## 🚀 Getting Started
+## Run Locally
 
 ```bash
-# Install dependencies
 npm install
-
-# Start development server
 npm run dev
-
-# Build for production
-npm run build
-
-# Preview production build
-npm run preview
 ```
+
+Open [http://localhost:3000](http://localhost:3000) in your browser.
+
+## Production Build
+
+```bash
+npm run build
+npm start
+```
+
+## Optional: Email API (Resend)
+
+To enable server-side form submission on `/contact`, set `RESEND_API_KEY` in `.env.local` and update the sender/recipient inside `app/api/email/route.js`. Without it, the contact form opens the visitor's email client pre-filled to `mrudhuln@uci.edu`.
