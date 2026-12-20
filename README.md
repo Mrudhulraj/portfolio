@@ -1,6 +1,6 @@
 # Mrudhulraj Natarajan — Portfolio
 
-Personal portfolio website built on the [heemmanshuu/portfolio](https://github.com/heemmanshuu/portfolio) Next.js 16 + Tailwind CSS v4 template, tailored for **Systems Engineering** and **AI Infrastructure**.
+Personal portfolio website built on Next.js 16 + Tailwind CSS v4 template, tailored for **Systems Engineering** and **AI Infrastructure**.
 
 ## Features
 
